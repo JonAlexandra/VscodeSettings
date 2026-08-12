@@ -98,14 +98,8 @@
   "scm.diffDecorations": "none",
   "workbench.editor.useModal": "off",
   "workbench.settings.editor": "json",
-  "yaml.disableSchemaDetection": [
-    "**/.github/workflows/*.yml",
-    "**/.github/workflows/*.yaml",
-    "**/.gitea/workflows/*.yml",
-    "**/.gitea/workflows/*.yaml",
-    "**/.forgejo/workflows/*.yml",
-    "**/.forgejo/workflows/*.yaml"
-  ],
+  "yaml.disableSchemaDetection": [],
   "ols.trace.server": "verbose",
   "ols.server.path": "~/Documents/private/repos/ols/ols",
+  "dev.containers.mountWaylandSocket": false,
 }
